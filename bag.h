@@ -4,6 +4,7 @@
  */
 #ifndef BAG_H
 #define BAG_H
+#include <cstddef>
 namespace csen79 {
 
 class Bag {
