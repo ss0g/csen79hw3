@@ -3,19 +3,24 @@
 
 #include "bag.h"
 
-using namespace csen79;
+namespace csen79 {
 
 class Set {
+public:
   using data_t = int;
-  public:
-    Set();
 
-    void insert(data_t);
-    int size(void);
-    void dump(void);
+  Set();
 
-  private:
-    Bag data;
+  void insert(const data_t &);
+  size_t size(void);
+  void dump(void);
+
+private:
+  static constexpr size_t DATA_SIZE = 30;
+  data_t data[DATA_SIZE];
+  size_t n;
 };
+
+} // namespace csen79
 
 #endif // SET_H
