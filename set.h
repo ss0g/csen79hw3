@@ -1,3 +1,10 @@
+/*
+ * Troy Edwards, Ashley Ivanov, Ashley Kaur, Anjie Obasunloye
+ * CSEN79 HW #3
+ * Prof. Wang
+ * 11 October 2025
+ */
+
 #ifndef SET_H
 #define SET_H
 

@@ -10,10 +10,13 @@ CXXFLAGS=$(OPT) $(STD)
 SRCS=bag.cxx bagtest.cxx
 OBJS=$(SRCS:.cxx=.o)
 
-all: bag
+all: bag set
 
 bag:	$(OBJS)
 	$(CXX) -o $@ $(CXXFLAGS) $+
+
+set: set.cxx settest.cxx
+	$(CXX) -o $@ $(CXXFLAGS) -lc $^
 
 clean:
 	/bin/rm bag $(OBJS)
